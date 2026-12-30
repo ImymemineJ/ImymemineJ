@@ -8,7 +8,7 @@ I build embedded and robotics software, from register-level firmware up to robot
 
 ## Projects
 
-<a href="https://github.com/ImymemineJ/ESWC_HOOD_SEEK"><img src="https://imymeminej.github.io/gif/hood.gif" width="330" align="left" alt="HOOD&amp;SEEK"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
+<a href="https://github.com/ImymemineJ/ESWC_HOOD_SEEK"><img src="https://imymeminej.github.io/gif/hood.gif" width="330" align="left" alt="HOOD&amp;SEEK"></a><img src="gap.svg" width="16" height="220" align="left" alt="">
 
 <h3><a href="https://github.com/ImymemineJ/ESWC_HOOD_SEEK">HOOD&amp;SEEK</a></h3>
 
@@ -20,7 +20,7 @@ I wired the hardware and wrote the firmware for both ESP32 boards. The cooktop s
 
 <br clear="left"><br>
 
-<a href="https://github.com/ImymemineJ/KHU_Adaptive_MCSA"><img src="https://imymeminej.github.io/gif/mcsa.gif" width="330" align="left" alt="MCSA"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
+<a href="https://github.com/ImymemineJ/KHU_Adaptive_MCSA"><img src="https://imymeminej.github.io/gif/mcsa.gif" width="330" align="left" alt="MCSA"></a><img src="gap.svg" width="16" height="220" align="left" alt="">
 
 <h3><a href="https://github.com/ImymemineJ/KHU_Adaptive_MCSA">MCSA</a></h3>
 
@@ -32,7 +32,7 @@ I built the fault logic and the link between the boards. No packet lost in a one
 
 <br clear="left"><br>
 
-<a href="https://github.com/ImymemineJ/ROKEY_RALLY"><img src="https://imymeminej.github.io/gif/rally.gif" width="330" align="left" alt="RALLY"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
+<a href="https://github.com/ImymemineJ/ROKEY_RALLY"><img src="https://imymeminej.github.io/gif/rally.gif" width="330" align="left" alt="RALLY"></a><img src="gap.svg" width="16" height="220" align="left" alt="">
 
 <h3><a href="https://github.com/ImymemineJ/ROKEY_RALLY">RALLY</a></h3>
 
@@ -44,7 +44,7 @@ Project lead and robot control. I cut the arm's move time by 23 to 28%.
 
 <br clear="left"><br>
 
-<a href="https://github.com/ImymemineJ/ROKEY_Palletris"><img src="https://imymeminej.github.io/gif/pal.gif" width="330" align="left" alt="Palletris"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
+<a href="https://github.com/ImymemineJ/ROKEY_Palletris"><img src="https://imymeminej.github.io/gif/pal.gif" width="330" align="left" alt="Palletris"></a><img src="gap.svg" width="16" height="220" align="left" alt="">
 
 <h3><a href="https://github.com/ImymemineJ/ROKEY_Palletris">Palletris</a></h3>
 
@@ -56,7 +56,7 @@ I wrote the packing algorithm. Average fill rose from 39.7% to 70.3%.
 
 <br clear="left"><br>
 
-<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/tb3.gif" width="330" align="left" alt="TurtleBot3"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
+<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/tb3.gif" width="330" align="left" alt="TurtleBot3"></a><img src="gap.svg" width="16" height="220" align="left" alt="">
 
 <h3>TurtleBot3</h3>
 
@@ -70,7 +70,7 @@ Project manager. I built the virtual map and the mission control, and tuned Nav2
 
 ## Also built
 
-<a href="https://github.com/ImymemineJ/ROKEY_TUNIO"><img src="https://imymeminej.github.io/gif/tunio.gif" width="200" align="left" alt="TUNIO"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
+<a href="https://github.com/ImymemineJ/ROKEY_TUNIO"><img src="https://imymeminej.github.io/gif/tunio.gif" width="200" align="left" alt="TUNIO"></a><img src="gap.svg" width="9" height="124" align="left" alt="">
 
 <b><a href="https://github.com/ImymemineJ/ROKEY_TUNIO">TUNIO</a></b>
 
@@ -78,7 +78,7 @@ Tunes a guitar by ear. I wrote the pitch detection and the web screen.
 
 <br clear="left"><br>
 
-<a href="https://github.com/ImymemineJ/ROKEY_MRO_Multi_AMR"><img src="https://imymeminej.github.io/gif/mro.gif" width="200" align="left" alt="MRO Multi-AMR"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
+<a href="https://github.com/ImymemineJ/ROKEY_MRO_Multi_AMR"><img src="https://imymeminej.github.io/gif/mro.gif" width="200" align="left" alt="MRO Multi-AMR"></a><img src="gap.svg" width="9" height="124" align="left" alt="">
 
 <b><a href="https://github.com/ImymemineJ/ROKEY_MRO_Multi_AMR">MRO Multi-AMR</a></b>
 
@@ -86,7 +86,7 @@ Brings parts to aircraft mechanics. I trained the detector and wrote its ROS 2 n
 
 <br clear="left"><br>
 
-<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/ptq.gif" width="200" align="left" alt="PTQ self-driving"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
+<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/ptq.gif" width="200" align="left" alt="PTQ self-driving"></a><img src="gap.svg" width="9" height="124" align="left" alt="">
 
 <b>PTQ self-driving</b>
 
@@ -94,7 +94,7 @@ A car that drives on a Raspberry Pi. I trained the lane model and the sign detec
 
 <br clear="left"><br>
 
-<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/voice.gif" width="200" align="left" alt="Voice lighting"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
+<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/voice.gif" width="200" align="left" alt="Voice lighting"></a><img src="gap.svg" width="9" height="124" align="left" alt="">
 
 <b>Voice lighting</b>
 
@@ -102,7 +102,7 @@ Operating room lights by voice on two ATmega328P. I wrote the light control and 
 
 <br clear="left"><br>
 
-<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/dokkhu.gif" width="200" align="left" alt="DOKKHU"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
+<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/dokkhu.gif" width="200" align="left" alt="DOKKHU"></a><img src="gap.svg" width="9" height="124" align="left" alt="">
 
 <b>DOKKHU</b>
 
