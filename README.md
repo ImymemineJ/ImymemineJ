@@ -8,7 +8,7 @@ I build embedded and robotics software, from register-level firmware up to robot
 
 ## Projects
 
-<a href="https://github.com/ImymemineJ/ESWC_HOOD_SEEK"><img src="https://imymeminej.github.io/gif/hood.gif" width="330" align="left" alt="HOOD&amp;SEEK"></a>
+<a href="https://github.com/ImymemineJ/ESWC_HOOD_SEEK"><img src="https://imymeminej.github.io/gif/hood.gif" width="330" align="left" alt="HOOD&amp;SEEK"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
 
 <h3><a href="https://github.com/ImymemineJ/ESWC_HOOD_SEEK">HOOD&amp;SEEK</a></h3>
 
@@ -16,11 +16,11 @@ I build embedded and robotics software, from register-level firmware up to robot
 
 I wired the hardware and wrote the firmware for both ESP32 boards. The cooktop shuts off within about 3 seconds even if the main board dies.
 
-<sub>C++, Linux, ESP32, I2C, UART</sub>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" height="24" alt="C++"> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" height="24" alt="Linux"> <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&amp;logo=espressif&amp;logoColor=white" height="24" alt="ESP32"> <img src="https://img.shields.io/badge/I2C-34506A?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMiA1aDIwTTIgMTBoMjBNNyA1djExTTE3IDEwdjZNNCAxNmg2djVINHpNMTQgMTZoNnY1aC02eicvPjwvc3ZnPg%3D%3D" height="24" alt="I2C"> <img src="https://img.shields.io/badge/UART-34506A?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMyA4aDE3TTE1IDNsNSA1LTUgNU0yMSAxN0g0TTkgMTJsLTUgNSA1IDUnLz48L3N2Zz4%3D" height="24" alt="UART">
 
 <br clear="left"><br>
 
-<a href="https://github.com/ImymemineJ/KHU_Adaptive_MCSA"><img src="https://imymeminej.github.io/gif/mcsa.gif" width="330" align="left" alt="MCSA"></a>
+<a href="https://github.com/ImymemineJ/KHU_Adaptive_MCSA"><img src="https://imymeminej.github.io/gif/mcsa.gif" width="330" align="left" alt="MCSA"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
 
 <h3><a href="https://github.com/ImymemineJ/KHU_Adaptive_MCSA">MCSA</a></h3>
 
@@ -28,11 +28,11 @@ I wired the hardware and wrote the firmware for both ESP32 boards. The cooktop s
 
 I built the fault logic and the link between the boards. No packet lost in a one-hour run.
 
-<sub>STM32, ADC with DMA, CMSIS-DSP, SPI</sub>
+<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&amp;logo=stmicroelectronics&amp;logoColor=white" height="24" alt="STM32"> <img src="https://img.shields.io/badge/ADC_with_DMA-34506A?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMiAyMWg1di01aDV2LTVoNVY2aDUnLz48cGF0aCBkPSdNMyAxMkM3IDExIDEwIDggMTIgMycvPjwvc3ZnPg%3D%3D" height="24" alt="ADC with DMA"> <img src="https://img.shields.io/badge/CMSIS--DSP-34506A?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNNSA1aDE0djE0SDV6TTkgNVYxLjUwME0xNSA1VjEuNTAwTTkgMjIuNTAwVjE5TTE1IDIyLjUwMFYxOU01IDlIMS41MDBNNSAxNUgxLjUwME0yMi41MDAgOUgxOU0yMi41MDAgMTVIMTknLz48cGF0aCBkPSdNOCAxMmMxLjMwMC00IDIuNzAwLTQgNCAwczIuNzAwIDQgNCAwJy8%2BPC9zdmc%2B" height="24" alt="CMSIS-DSP"> <img src="https://img.shields.io/badge/SPI-34506A?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMiA1aDE3TTIgMTBoMTdNNSAxNWgxN00yIDIwaDE3TTE2IDJsMyAzLTMgM004IDEybC0zIDMgMyAzJy8%2BPC9zdmc%2B" height="24" alt="SPI">
 
 <br clear="left"><br>
 
-<a href="https://github.com/ImymemineJ/ROKEY_RALLY"><img src="https://imymeminej.github.io/gif/rally.gif" width="330" align="left" alt="RALLY"></a>
+<a href="https://github.com/ImymemineJ/ROKEY_RALLY"><img src="https://imymeminej.github.io/gif/rally.gif" width="330" align="left" alt="RALLY"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
 
 <h3><a href="https://github.com/ImymemineJ/ROKEY_RALLY">RALLY</a></h3>
 
@@ -40,11 +40,11 @@ I built the fault logic and the link between the boards. No packet lost in a one
 
 Project lead and robot control. I cut the arm's move time by 23 to 28%.
 
-<sub>ROS 2, Doosan M0609, Python, Docker</sub>
+<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&amp;logo=ros&amp;logoColor=white" height="24" alt="ROS 2"> <img src="https://img.shields.io/badge/Doosan_M0609-005EB8?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMyAyMS41MDBoMTBNOCAyMXYtNk04IDEyLjUwMEwxMSA1LjUwME0xMy41MDAgNC41MDBMMTkgOU0xOSA5djRNMTYgMTZ2LTNoNnYzJy8%2BPGNpcmNsZSBjeD0nOCcgY3k9JzE0JyByPScyJy8%2BPGNpcmNsZSBjeD0nMTInIGN5PSc0JyByPScyJy8%2BPC9zdmc%2B" height="24" alt="Doosan M0609"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" height="24" alt="Python"> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" height="24" alt="Docker">
 
 <br clear="left"><br>
 
-<a href="https://github.com/ImymemineJ/ROKEY_Palletris"><img src="https://imymeminej.github.io/gif/pal.gif" width="330" align="left" alt="Palletris"></a>
+<a href="https://github.com/ImymemineJ/ROKEY_Palletris"><img src="https://imymeminej.github.io/gif/pal.gif" width="330" align="left" alt="Palletris"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
 
 <h3><a href="https://github.com/ImymemineJ/ROKEY_Palletris">Palletris</a></h3>
 
@@ -52,11 +52,11 @@ Project lead and robot control. I cut the arm's move time by 23 to 28%.
 
 I wrote the packing algorithm. Average fill rose from 39.7% to 70.3%.
 
-<sub>Python, Isaac Sim, ROS 2, Doosan H2017</sub>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" height="24" alt="Python"> <img src="https://img.shields.io/badge/Isaac_Sim-76B900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" height="24" alt="Isaac Sim"> <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&amp;logo=ros&amp;logoColor=white" height="24" alt="ROS 2"> <img src="https://img.shields.io/badge/Doosan_H2017-005EB8?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMyAyMS41MDBoMTBNOCAyMXYtNk04IDEyLjUwMEwxMSA1LjUwME0xMy41MDAgNC41MDBMMTkgOU0xOSA5djRNMTYgMTZ2LTNoNnYzJy8%2BPGNpcmNsZSBjeD0nOCcgY3k9JzE0JyByPScyJy8%2BPGNpcmNsZSBjeD0nMTInIGN5PSc0JyByPScyJy8%2BPC9zdmc%2B" height="24" alt="Doosan H2017">
 
 <br clear="left"><br>
 
-<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/tb3.gif" width="330" align="left" alt="TurtleBot3"></a>
+<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/tb3.gif" width="330" align="left" alt="TurtleBot3"></a><img src="gap.svg" width="4" height="220" align="left" alt="">
 
 <h3>TurtleBot3</h3>
 
@@ -64,13 +64,13 @@ I wrote the packing algorithm. Average fill rose from 39.7% to 70.3%.
 
 Project manager. I built the virtual map and the mission control, and tuned Nav2 for tight curves.
 
-<sub>ROS 2, Nav2, SLAM, YOLOv8, OpenCV</sub>
+<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&amp;logo=ros&amp;logoColor=white" height="24" alt="ROS 2"> <img src="https://img.shields.io/badge/Nav2-22314E?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMjEgM0wzIDEwLjUwMGw4IDIuNTAwIDIuNTAwIDh6JyBmaWxsPScjZmZmJy8%2BPC9zdmc%2B" height="24" alt="Nav2"> <img src="https://img.shields.io/badge/SLAM-22314E?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzIuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMTIgMjJjLTUtNi03LjUwMC05LTcuNTAwLTEyLjUwMGE3LjUwMCA3LjUwMCAwIDAgMSAxNSAwQzE5LjUwMCAxMyAxNyAxNiAxMiAyMnonLz48Y2lyY2xlIGN4PScxMicgY3k9JzkuNTAwJyByPScyLjUwMCcvPjwvc3ZnPg%3D%3D" height="24" alt="SLAM"> <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&amp;logo=ultralytics&amp;logoColor=white" height="24" alt="YOLOv8"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" height="24" alt="OpenCV">
 
 <br clear="left"><br>
 
 ## Also built
 
-<a href="https://github.com/ImymemineJ/ROKEY_TUNIO"><img src="https://imymeminej.github.io/gif/tunio.gif" width="200" align="left" alt="TUNIO"></a>
+<a href="https://github.com/ImymemineJ/ROKEY_TUNIO"><img src="https://imymeminej.github.io/gif/tunio.gif" width="200" align="left" alt="TUNIO"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
 
 <b><a href="https://github.com/ImymemineJ/ROKEY_TUNIO">TUNIO</a></b>
 
@@ -78,7 +78,7 @@ Tunes a guitar by ear. I wrote the pitch detection and the web screen.
 
 <br clear="left"><br>
 
-<a href="https://github.com/ImymemineJ/ROKEY_MRO_Multi_AMR"><img src="https://imymeminej.github.io/gif/mro.gif" width="200" align="left" alt="MRO Multi-AMR"></a>
+<a href="https://github.com/ImymemineJ/ROKEY_MRO_Multi_AMR"><img src="https://imymeminej.github.io/gif/mro.gif" width="200" align="left" alt="MRO Multi-AMR"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
 
 <b><a href="https://github.com/ImymemineJ/ROKEY_MRO_Multi_AMR">MRO Multi-AMR</a></b>
 
@@ -86,7 +86,7 @@ Brings parts to aircraft mechanics. I trained the detector and wrote its ROS 2 n
 
 <br clear="left"><br>
 
-<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/ptq.gif" width="200" align="left" alt="PTQ self-driving"></a>
+<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/ptq.gif" width="200" align="left" alt="PTQ self-driving"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
 
 <b>PTQ self-driving</b>
 
@@ -94,7 +94,7 @@ A car that drives on a Raspberry Pi. I trained the lane model and the sign detec
 
 <br clear="left"><br>
 
-<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/voice.gif" width="200" align="left" alt="Voice lighting"></a>
+<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/voice.gif" width="200" align="left" alt="Voice lighting"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
 
 <b>Voice lighting</b>
 
@@ -102,7 +102,7 @@ Operating room lights by voice on two ATmega328P. I wrote the light control and 
 
 <br clear="left"><br>
 
-<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/dokkhu.gif" width="200" align="left" alt="DOKKHU"></a>
+<a href="https://imymeminej.github.io"><img src="https://imymeminej.github.io/gif/dokkhu.gif" width="200" align="left" alt="DOKKHU"></a><img src="gap.svg" width="4" height="125" align="left" alt="">
 
 <b>DOKKHU</b>
 
